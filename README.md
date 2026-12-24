@@ -2,6 +2,8 @@
 
 Electron kiosk app for speaking with an AI embodiment of János Pilinszky. The app streams text + audio chunks from a GPU backend, uses RAG over Pilinszky texts, and supports microphone transcription via Google Cloud Speech-to-Text.
 
+Built by [bendeguz06](https://github.com/bendeguz06) and [Mester](https://github.com/MesterMan03), who wrote the avatar, speech input and Docker setup.
+
 ## Current architecture
 
 - Electron (`src/main/index.ts`) calls backend `POST /chat/stream` and consumes NDJSON events.
